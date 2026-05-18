@@ -1,0 +1,38 @@
+export const projects = [
+  {
+    title: 'Config-Driven Full Stack App Runtime',
+    category: 'Full Stack Platform',
+    description: 'Engineered a config-driven platform that generates dynamic UIs and backend CRUD APIs from JSON configs, including PostgreSQL schema creation, forms, tables, localization, event notifications, authentication, and user-level data isolation.',
+    stack: ['React', 'Node.js', 'PostgreSQL', 'REST APIs', 'Authentication'],
+    github: 'https://github.com/Aditya0007-cloud/app-generator',
+    demo: 'https://app-generator-frontend.onrender.com/',
+    image: '/project-1.svg',
+  },
+  {
+    title: 'Beatify',
+    category: 'MERN Music Application',
+    description: 'Developed a Spotify-inspired full-stack music application with JWT authentication, personalized dashboards, drag-and-drop playlist ordering, Spotify Web Playback SDK integration, and RESTful APIs.',
+    stack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'JWT', 'Spotify SDK'],
+    github: 'https://github.com/Aditya0007-cloud/adivi-music-playlist-manager',
+    demo: 'https://adivi-client.onrender.com/',
+    image: '/project-2.svg',
+  },
+  {
+    title: 'URL Shortener Backend',
+    category: 'Spring Boot API',
+    description: 'Built a scalable URL shortening service with REST APIs, collision-resistant short code generation, redirection logic, clean backend architecture, and cURL-tested workflows.',
+    stack: ['Java', 'Spring Boot', 'REST APIs', 'Git'],
+    github: 'https://github.com/Aditya0007-cloud/URL-shortener-backend',
+    demo: '#projects',
+    image: '/project-3.svg',
+  },
+  {
+    title: 'AI Resume Screening & Ranking System',
+    category: 'Full Stack + AI',
+    description: 'Developed an AI-powered resume screening app with Next.js, FastAPI, Tailwind CSS, TF-IDF similarity, OpenAI-powered scoring, resume parsing APIs, filtering, ranking, CSV export, and SQLite storage.',
+    stack: ['Next.js', 'FastAPI', 'Tailwind CSS', 'OpenAI API', 'SQLite'],
+    github: 'https://github.com/Aditya0007-cloud/resume-screening-system',
+    demo: '#projects',
+    image: '/project-4.svg',
+  },
+];

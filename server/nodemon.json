@@ -1,0 +1,6 @@
+{
+  "watch": ["index.js"],
+  "ignore": [".env", "package-lock.json", "node_modules"],
+  "ext": "js",
+  "delay": "250"
+}
